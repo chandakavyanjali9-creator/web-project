@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Information</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff1f2;
+        }
+
+        header {
+            background: linear-gradient(to right, #7e22ce, #db2777);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 35px;
+        }
+
+
+        nav {
+            background-color: #581c87;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fbcfe8;
+        }
+
+        .main {
+            background-color: #fce7f3;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .main h2 {
+            color: #7e22ce;
+            font-size: 28px;
+        }
+
+        .main p {
+            color: #4c1d95;
+            font-size: 18px;
+        }
+
+    
+        .section {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #86198f;
+            margin-bottom: 25px;
+        }
+
+    
+        .box {
+            background-color: white;
+            border: 2px solid #f9a8d4;
+            padding: 20px;
+            margin: 15px;
+            display: inline-block;
+            width: 250px;
+            vertical-align: top;
+        }
+
+        .box h3 {
+            color: #be185d;
+        }
+
+        .box p {
+            color: #4c1d95;
+            line-height: 1.5;
+        }
+
+
+        .emergency {
+            background-color: #fbcfe8;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .emergency h2 {
+            color: #9d174d;
+        }
+
+        .emergency p {
+            color: #831843;
+            font-size: 18px;
+        }
+
+    
+        footer {
+            background-color: #581c87;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>SMART SOLUTIONS FOR SMART HEALTH</h1>
+        <p>Your Health, Our Happiness</p>
+    </header>
+
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="main" id="home">
+        <h2>Welcome to HealthCare Center</h2>
+
+        <p>
+            Health is the greatest wealth.
+            Take care of your body and live a happy life.
+        </p>
+
+        <p>
+            Eat Healthy | Stay Fit | Stay Happy
+        </p>
+    </div>
+
+
+    <div class="section" id="services">
+
+        <h2>Our Healthcare Services</h2>
+
+        <div class="box">
+            <h3>General Checkup</h3>
+            <p>
+                Regular health checkups help
+                you understand your health.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Medical Consultation</h3>
+            <p>
+                Consult qualified doctors
+                for health-related problems.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>First Aid</h3>
+            <p>
+                Learn basic first aid
+                for emergency situations.
+            </p>
+        </div>
+
+    </div>
+    <div class="section" id="tips">
+
+        <h2>Healthy Lifestyle Tips</h2>
+
+        <div class="box">
+            <h3>Drink Water</h3>
+            <p>
+                Drink enough water
+                to keep your body hydrated.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Eat Healthy Food</h3>
+            <p>
+                Eat fruits, vegetables
+                and nutritious food.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Exercise Daily</h3>
+            <p>
+                Walk or exercise regularly
+                to keep your body fit.
+            </p>
+        </div>
+
+    </div>
+    <div class="emergency">
+
+        <h2>Emergency Information</h2>
+
+        <p>
+            In case of a medical emergency,
+            contact emergency services immediately.
+        </p>
+
+        <p>
+            Emergency Number: 112
+        </p>
+
+    </div>
+    <div class="section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: healthcare@example.com</p>
+
+        <p>Phone: 9876543210</p>
+
+        <p>Address: Healthcare Center, India</p>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 HealthCare Center</p>
+
+        <p>Take Care of Your Health!</p>
+
+    </footer>
+
+</body>
+</html>
